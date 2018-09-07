@@ -21,20 +21,20 @@ docker exec -it dev bash
 
 Install Node.js also installs npm 
 
-	node –version
-	node –v 
-	npm –v   npm version
-	npm run win:build
-	npm install or npm i
-	npm install -g npm - to update npm version
-	npm i flow-bin@0.63.1 – update to this version
-	npm run dev 
-	npm test or npm run test – run tests locally
-	npm run documentation 
-	npm install –g documentation
-	npm run win:test:coverage:flow – failed
-	npm test:ci   - continuous integration
-	npm I –g cypress   --- Install cypress
+* node –version
+* node –v 
+* npm –v   npm version
+* npm run win:build
+* npm install or npm i
+* npm install -g npm - to update npm version
+* npm i flow-bin@0.63.1 – update to this version
+* npm run dev 
+* npm test or npm run test – run tests locally
+* npm run documentation 
+* npm install –g documentation
+* npm run win:test:coverage:flow – failed
+* npm test:ci   - continuous integration
+* npm I –g cypress   --- Install cypress
 
  
 
