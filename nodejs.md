@@ -52,16 +52,15 @@ Webstorm runs on karma
 android:watch –automatically run the test , don’t need wait 
 On Android device Emulator:
 On the GIT command prompt
-	adb
-	adb devices  -- verify a physical device is connected
-	select a mobile device 
-	
+* adb
+* adb devices  -- verify a physical device is connected
+* select a mobile device ;
 On one GIT cmd prompt 
-	appium – required if running Unit tests on emulator or device
+* appium – required if running Unit tests on emulator or device
 
 On Another GIT cmd prompt
-	npm run test:android 
-	npm run test:head –shows on the chrome  browser
+* npm run test:android 
+* npm run test:head –shows on the chrome  browser
 
 
 
@@ -72,7 +71,7 @@ ANDROID_SDK
 
 After setting env variable – Can restart a cmd prompt or can do it on the AS.
 
-Shortcut on the Android studio  Go to File Invalidate Caches/Restart  Just Restart.
+Shortcut on the Android studio -->Go to File --> Invalidate Caches/Restart -->Just Restart.
 
 
 Jasmine & Es6 java scripts
@@ -80,7 +79,7 @@ Jasmine & Es6 java scripts
 Updates to package.json 
 git config --global core.autocrlf true
 update the terminal to use GIT bash :
-File preferences settings Integrated Terminal 
+File -->preferences -->settings -->Integrated Terminal 
 Add the following : 
 
 {"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
